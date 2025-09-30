@@ -1,0 +1,6 @@
+D:\Info\SistemasPrincipales\Testing\Retos\quarkus-tipo-cambio\src\main\java\com\bank\tipocambio\controller\TipoCambioResource.java
+D:\Info\SistemasPrincipales\Testing\Retos\quarkus-tipo-cambio\src\main\java\com\bank\tipocambio\dto\TipoCambioResponse.java
+D:\Info\SistemasPrincipales\Testing\Retos\quarkus-tipo-cambio\src\main\java\com\bank\tipocambio\entity\ConsultaEntity.java
+D:\Info\SistemasPrincipales\Testing\Retos\quarkus-tipo-cambio\src\main\java\com\bank\tipocambio\repository\ConsultaRepository.java
+D:\Info\SistemasPrincipales\Testing\Retos\quarkus-tipo-cambio\src\main\java\com\bank\tipocambio\service\ExternalApiService.java
+D:\Info\SistemasPrincipales\Testing\Retos\quarkus-tipo-cambio\src\main\java\com\bank\tipocambio\service\TipoCambioService.java

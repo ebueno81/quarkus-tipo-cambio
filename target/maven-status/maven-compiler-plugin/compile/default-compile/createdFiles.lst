@@ -1,0 +1,7 @@
+com\bank\tipocambio\controller\TipoCambioResource.class
+com\bank\tipocambio\service\ExternalApiService.class
+com\bank\tipocambio\service\TipoCambioService.class
+com\bank\tipocambio\dto\TipoCambioResponse.class
+com\bank\tipocambio\controller\TipoCambioResource$ErrorMessage.class
+com\bank\tipocambio\entity\ConsultaEntity.class
+com\bank\tipocambio\repository\ConsultaRepository.class
